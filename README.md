@@ -111,10 +111,8 @@ The CSV contains the following fields:
 
 ### Successful API Integration and CSV Export
 
-![Application Execution](screenshots/application_execution.png)
+![Application Execution](screenshots/applicationexecution.png)
 
-### Automated Test Results
-
-![Pytest Results](screenshots/automated_tests.png)
+![Automated Tests](screenshots/automatedtests.png)
 
 
