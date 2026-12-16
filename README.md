@@ -58,3 +58,52 @@ python-api-data-processing/
 ## Project Scope
 
 This is an independent learning and portfolio project. It uses publicly available sample data and does not process clinical, genomic or personal health information.
+
+
+
+## Execution Results
+
+The application was successfully executed using Python.
+
+### API Integration
+- REST API endpoint: JSONPlaceholder
+- HTTP method: GET
+- Records retrieved: 100
+- Valid records processed: 100
+- CSV records exported: 100
+
+### Automated Testing
+
+All four unit tests passed successfully using Pytest.
+
+| Test | Result |
+|---|---|
+| Valid record transformation | PASSED |
+| Missing field validation | PASSED |
+| Invalid title validation | PASSED |
+| Empty input handling | PASSED |
+
+### Sample Output
+
+The application generates:
+
+`output/processed_records.csv`
+
+The CSV contains the following fields:
+
+- record_id
+- owner_id
+- title
+- title_length
+
+### Development Practices Demonstrated
+
+- Modular Python application design
+- REST API integration
+- JSON data handling
+- Data validation and transformation
+- Exception handling and logging
+- CSV file processing
+- Automated unit testing
+- Dependency and virtual environment management
+
