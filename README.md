@@ -1,5 +1,6 @@
 # python-api-data-processing
 Python application demonstrating REST API integration, data validation, transformation, CSV processing and automated testing.
+
 # Python API and Data Processing Application
 
 A personal Python portfolio project demonstrating REST API integration, data validation, transformation, CSV processing, error handling and automated testing.
@@ -32,7 +33,7 @@ The project demonstrates foundational software development practices using Pytho
 
 ## Project Structure
 
-
+```text
 python-api-data-processing/
 ├── README.md
 ├── requirements.txt
@@ -44,7 +45,7 @@ python-api-data-processing/
 │   └── main.py
 └── tests/
     └── test_data_processor.py
-
+```
 
 ## Setup and Execution
 
